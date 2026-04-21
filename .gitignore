@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Model & training artifacts
+best_model.pt
+losses.json
+
+# Outputs
+outputs/
+logs/
+
+# macOS
+.DS_Store
